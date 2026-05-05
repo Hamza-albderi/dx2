@@ -1,0 +1,23 @@
+{
+  "name": "text-api",
+  "version": "1.0.0",
+  "description": "Node.js API with Neon PostgreSQL for storing and retrieving text",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "api",
+    "express",
+    "postgresql",
+    "neon"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.18.2",
+    "pg": "^8.11.3"
+  }
+}
